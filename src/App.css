@@ -1,0 +1,29 @@
+:root {
+    --color-prin: #787576;
+    --color-sec: #ebe0cf;
+    --color-ter: #f44f4f;
+}
+
+.div-inclinado{
+    clip-path: polygon(0 0, 100% 0, 71% 100%, 0% 100%);
+}
+.z-99{
+    z-index: 99;
+}
+
+.bg-prin{
+    background-color: var(--color-prin) !important;
+}
+.bg-sec{
+    background-color: var(--color-sec) !important;
+}
+.bg-ter{
+    background-color: var(--color-ter) !important;
+}
+
+
+@media screen and (max-width: 768px) {
+    .div-inclinado {
+        clip-path: none;
+    }
+}
